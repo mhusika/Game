@@ -1,0 +1,237 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  overflow: hidden;
+  background-color: #2c3e50;
+}
+
+#start {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+#bgCanvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.title {
+  position: absolute;
+  top: 15%;
+  width: 100%;
+  text-align: center;
+  font-size: 130px;
+  font-weight: 900;
+  color: #ecf0f1;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  font-family: "Raleway", sans-serif;
+  margin-top: -70px;
+}
+
+.title span {
+  color: #e74c3c;
+}
+.content {
+  position: relative;
+  z-index: 2;
+  background: #34495e;
+  padding: 40px;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 350px;
+  height: auto;
+  text-align: center;
+  margin: 0 auto;
+  top: 35%;
+}
+
+.topButtons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+#about {
+  gap: 10px;
+  width: 220px;
+  text-align: center;
+}
+
+#instr {
+  gap: 10px;
+  width: 220px;
+  text-align: center;
+}
+
+.topButtons button {
+  font-size: 18px;
+  padding: 6px 10px;
+  background: #8e44ad;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.topButtons button:hover {
+  background: #5c2573;
+}
+
+#instrPopup {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  max-width: 90%;
+  display: none;
+  z-index: 3;
+  text-align: left;
+}
+
+#instrPopup h2 {
+  margin-top: 0;
+  text-align: center;
+  font-weight: bold;
+}
+
+#instrPopup button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  background-color: #2c3e50;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#instrPopup button:hover {
+  background-color: #182431;
+}
+
+#aboutPopup {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  max-width: 90%;
+  display: none;
+  z-index: 3;
+  text-align: left;
+  font-size: 15px;
+}
+
+#aboutPopup h2 {
+  margin-top: 0;
+  text-align: center;
+  font-weight: bold;
+}
+
+#aboutPopup button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  background-color: #2c3e50;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#aboutPopup button:hover {
+  background-color: #182431;
+}
+
+input[type="text"] {
+  width: 90%;
+  padding: 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-top: 30px;
+}
+
+.colorPick {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 20px;
+  color: #ccc;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.colorPick input[type="color"] {
+  width: 40px;
+  height: 30px;
+  border: none;
+  cursor: pointer;
+}
+#playBtn {
+  font-size: 20px;
+  font-weight: bold;
+  padding: 12px 30px;
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 20px;
+  height: 70px;
+}
+
+#playBtn:hover {
+  background: #c0392b;
+}
+
+#error {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #e74c3c;
+  color: white;
+  padding: 30px 40px;
+  border-radius: 15px;
+  text-align: center;
+  font-weight: bold;
+  display: none;
+  z-index: 5;
+}
+
+#error button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #c0392b;
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+#error button:hover {
+  background-color: #992d22;
+}

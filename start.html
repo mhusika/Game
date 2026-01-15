@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Circle Hunt</title>
+  <link rel="stylesheet" href="start.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@600;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="../slike/circle.png" alt="Logo">
+
+</head>
+
+<body>
+
+  <div id="start">
+
+    <canvas id="bgCanvas"></canvas>
+    <h1 class="title">Circle <span>Hunt</span></h1>
+
+    <div class="content">
+
+      <div id="error">
+        <p>Please enter your name!</p>
+        <button id="close">OK</button>
+      </div>
+
+      <div class="topButtons">
+        <button id="instr">INSTRUCTIONS</button>
+        <button id="about">ABOUT</button>
+      </div>
+
+      <input type="text" id="playerName" placeholder="Nick">
+
+      <div class="colorPick">
+        <span>Select your circle color</span>
+        <input type="color" id="playerColor" value="#8E44AD">
+      </div>
+
+      <button id="playBtn">PLAY</button>
+    </div>
+
+    <div id="instrPopup">
+      <h2>HOW TO PLAY</h2>
+      <ul>
+        <li>Move your circle using W/A/S/D or arrow keys.</li>
+        <li>Eat smaller circles to grow.</li>
+        <li>Avoid larger circles – touching them ends the game.</li>
+        <li>Goal: survive and grow as much as possible.</li>
+      </ul>
+      <button id="closeInstr">CLOSE</button>
+    </div>
+
+
+    <div id="aboutPopup">
+      <h2>ABOUT</h2>
+      <p>
+        "Circle Hunt" is a browser-based game developed as a web programming project.
+      </p>
+      <p>
+        Developed by: <strong>Muamera Husika</strong><br>
+        Year: 2026<br>
+        Tools used: HTML, CSS, JavaScript
+      </p>
+      <button id="closeAbout">CLOSE</button>
+    </div>
+
+  </div>
+
+
+  <script src="start.js"></script>
+</body>
+
+</html>

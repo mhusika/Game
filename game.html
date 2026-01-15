@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Circle Hunt</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="game.css">
+  <link rel="icon" type="image/x-icon" href="../slike/circle.png" alt="Logo">
+</head>
+
+<body>
+
+  <canvas id="gameCanvas"></canvas>
+
+  <div class="flash" id="flash"></div>
+
+  <div id="gameOverCard">
+    <h2>Game Over</h2>
+    <p id="finalScore">Score: 0 | Time: 0s</p>
+    <button id="restartBtn">Restart</button>
+    <button id="backToStartBtn">Back to Menu</button>
+  </div>
+
+  <div id="touchControls">
+    <button id="upBtn" class="touchBtn">▲</button>
+    <button id="leftBtn" class="touchBtn">◀</button>
+    <button id="downBtn" class="touchBtn">▼</button>
+    <button id="rightBtn" class="touchBtn">▶</button>
+  </div>
+
+
+  <audio id="eatSound" src="../zvukovi/eat.mp3"></audio>
+  <audio id="loseSound" src="../zvukovi/lose.mp3"></audio>
+  <audio id="bgSound" src="../zvukovi/sea.mp3" loop></audio>
+
+  <script src="game.js"></script>
+
+</body>
+
+</html>
